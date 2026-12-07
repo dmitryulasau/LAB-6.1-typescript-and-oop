@@ -12,6 +12,7 @@ export class Product {
   displayDetails(): string {
     return `${this.name} - SKU: ${this.sku} - $${this.price}`;
   }
+  
   getPriceWithTax(): number {
     return this.price;
   }

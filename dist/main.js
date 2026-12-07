@@ -22,4 +22,9 @@ console.log(sortByName(products));
 console.log("----------");
 console.log("Sort By Price:");
 console.log(sortByPrice(products));
+console.log("-------- Challenge 3 --------");
+const productBulk = new PhysicalProduct("TB001", "Tennis Ball", 3, 0.1);
+let quantity = 100;
+console.log(`Price befor Bulk Discount: $${productBulk.getPriceWithTax() * quantity}`);
+console.log(`Bulk Price after Discount $${productBulk.getBulkPrice(quantity)}`);
 //# sourceMappingURL=main.js.map

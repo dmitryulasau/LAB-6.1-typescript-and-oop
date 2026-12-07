@@ -1,6 +1,8 @@
 import { Product } from "./Product.js";
 export class PhysicalProduct extends Product {
     weight;
+    bulkQuantity = 10;
+    bulkDiscount = 10;
     constructor(sku, name, price, weight) {
         super(sku, name, price);
         this.weight = weight;
@@ -13,6 +15,13 @@ export class PhysicalProduct extends Product {
     }
     applyDiscount(discount) {
         return this.price - this.price * (discount / 100);
+    }
+    getBulkPrice(quantity) {
+        let productPrice = this.price;
+        if (quantity >= this.bulkQuantity) {
+            productPrice = this.applyDiscount(this.bulkDiscount);
+        }
+        return productPrice * quantity;
     }
 }
 //# sourceMappingURL=PhysicalProduct.js.map
