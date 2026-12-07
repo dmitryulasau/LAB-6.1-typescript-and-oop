@@ -11,5 +11,8 @@ export class PhysicalProduct extends Product {
     get formattedWeight() {
         return `${this.weight} kg`;
     }
+    applyDiscount(discount) {
+        return this.price - this.price * (discount / 100);
+    }
 }
 //# sourceMappingURL=PhysicalProduct.js.map

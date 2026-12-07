@@ -10,4 +10,7 @@ for (const product of products) {
     console.log(`Price with tax: $${calculateTax(product)}`);
     console.log("----------");
 }
+// Challenge
+console.log("-------- Challenge --------");
+console.log(`Product with a discount: $${productPhysical.applyDiscount(20)}`);
 //# sourceMappingURL=main.js.map
