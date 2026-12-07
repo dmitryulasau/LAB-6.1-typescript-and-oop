@@ -8,7 +8,7 @@ export class Product {
         this.price = price;
     }
     displayDetails() {
-        return `${this.name} - SKU: ${this.sku} - ${this.price}`;
+        return `${this.name} - SKU: ${this.sku} - $${this.price}`;
     }
     getPriceWithTax() {
         return this.price;
